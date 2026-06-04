@@ -5,7 +5,7 @@
     "preact": ">=10"
   },
   "devDependencies": {
-    "@create-figma-plugin/build": "^2.2.0",
+    "@create-figma-plugin/build": "^4.0.3",
     "@create-figma-plugin/tsconfig": "^2.2.0",
     "@figma/plugin-typings": "1.57.1",
     "typescript": ">=4"
